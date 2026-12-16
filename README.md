@@ -4,7 +4,7 @@
 
 <h1 align="center">vitrum</h1>
 
-<h2>Vitrum is moving to <a href="https://github.com/VictiDE">VictiDE</a> soon.</h2>
+<h2 align="center">Vitrum is moving to <a href="https://github.com/VictiDE">VictiDE</a> as a look soon.</h2>
 <p align="center">
   A glass desktop for <a href="https://github.com/YaLTeR/niri">niri</a>, coloured by your wallpaper and lit from within.
 </p>
